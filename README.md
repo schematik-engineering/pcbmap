@@ -1,5 +1,5 @@
 # pcbmap
-<img width="1918" height="1350" alt="image" src="https://github.com/user-attachments/assets/a663509c-4dd4-4dba-a289-203358c1fcce" />
+<!--<img width="1918" height="1350" alt="image" src="https://github.com/user-attachments/assets/a663509c-4dd4-4dba-a289-203358c1fcce" />-->
 
 An experiment in **human-centred PCB design**: an ESP32-S3 development board that is
 pin-compatible with the ESP32-S3-DevKitC-1, but designed around the person using it.
