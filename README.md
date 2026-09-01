@@ -1,4 +1,5 @@
 # pcbmap
+<img width="1918" height="1350" alt="image" src="https://github.com/user-attachments/assets/a663509c-4dd4-4dba-a289-203358c1fcce" />
 
 An experiment in **human-centred PCB design**: an ESP32-S3 development board that is
 pin-compatible with the ESP32-S3-DevKitC-1, but designed around the person using it.
@@ -13,7 +14,11 @@ The full story and the reasoning behind each decision is in the article:
 
 ## Images
 
-_(screenshots / GIFs of the board to be added)_
+<img width="1100" height="733" alt="image" src="https://github.com/user-attachments/assets/e4b2fae1-79bb-4e43-9d6f-cc9ad24be927" />
+A picture with on the left the original ESP-32-Devkit-C1, on the right a redesigned version with exactly the same pinout, same features (basically at similar cost) but where the board is redesigned to make the pin number and description clearly visible.
+
+<img width="1208" height="906" alt="Kapture 2026-08-27 at 16 14 37" src="https://github.com/user-attachments/assets/af33e36e-7424-4c90-854a-8176af5431d1" />
+Since the PCB is self explanatory; it can also help with understanding a video (clip); here used to explain [how to use an LED to measure light](https://www.hackster.io/lemio/use-an-led-to-measure-light-9dface)
 
 ## Files
 
