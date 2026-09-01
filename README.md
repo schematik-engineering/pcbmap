@@ -31,3 +31,9 @@ Since the PCB is self explanatory; it can also help with understanding a video (
 ### Manufacturing — [`esp32-s3/manufactoring/`](esp32-s3/manufactoring/)
 Gerbers, drill files, colourful silkscreen artwork and flying-probe test data, ready to
 send to a fab. See [How-to-order-PCB.txt](esp32-s3/manufactoring/How-to-order-PCB.txt).
+
+## Licence
+
+This work is licensed under a
+[Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/)
+(CC BY-SA 4.0) — © Geert Roumen. See [LICENSE](LICENSE).
